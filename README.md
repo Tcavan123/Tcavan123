@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi, I'm Travis 👋
 
-<!--
-**Tcavan123/Tcavan123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Business Analytics and Information Systems senior at the University of South Florida, graduating May 2027. I work with data end-to-end — cleaning messy real-world datasets, building models, and turning the output into recommendations someone can actually act on.
 
-Here are some ideas to get you started:
+Alongside school, I do contract work in AI data quality: evaluating model outputs against detailed rubrics and performing QA on large-scale annotation pipelines across image, video, text, and audio tasks.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tools:** Python (pandas, NumPy, Matplotlib, scikit-learn) · SQL · Tableau · Excel · C#
+
+### Projects
+
+- **[HomeValue Partners: Property Valuation](https://github.com/Tcavan123/homevalue-regression)** — Multiple linear regression predicting property values (R² = 0.923), applied to five acquisition targets with buy/pass recommendations. Uses the model's own error band to separate real opportunities from noise.
+
+More coming: a normalized SQL database design for property management analytics, and a Tableau dashboard analyzing 16,000+ sales records.
+
+📫 [LinkedIn](https://www.linkedin.com/in/travis-cavan/) · tcavan@usf.edu
