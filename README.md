@@ -10,6 +10,8 @@ Alongside school, I do contract work in AI data quality: evaluating model output
 
 - **[HomeValue Partners: Property Valuation](https://github.com/Tcavan123/homevalue-regression)** — Multiple linear regression predicting property values (R² = 0.923), applied to five acquisition targets with buy/pass recommendations. Uses the model's own error band to separate real opportunities from noise.
 
-More coming: a normalized SQL database design for property management analytics, and a Tableau dashboard analyzing 16,000+ sales records.
+- **[Campus Café Ordering System](https://github.com/Tcavan123/campus-cafe-database)** — Normalized MySQL database design with foreign key constraints, price snapshotting for historical accuracy, and analytical queries covering daily revenue, product performance, and customer lifetime value.
+
+More coming: a Tableau dashboard analyzing 16,000+ sales records, and a SQL analysis against a large public dataset.
 
 📫 [LinkedIn](https://www.linkedin.com/in/travis-cavan/) · tcavan@usf.edu
